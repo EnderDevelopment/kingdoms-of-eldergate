@@ -1,0 +1,85 @@
+{
+  "name": "Kingdoms of Eldervale",
+  "description": "Medieval fantasy kingdom-building and RPG modpack: MineColonies, classes and levelling, magic, mythical beasts, epic worldgen and Distant Horizons.",
+  "target": {
+    "minecraft_version": "1.20.1",
+    "loader": "forge",
+    "loader_version": "47.3.0"
+  },
+  "memory": { "xms_gb": 6, "xmx_gb": 12 },
+  "categories": {
+    "kingdom_building": [
+      { "name": "MineColonies", "slug": "minecolonies" },
+      { "name": "Structurize", "slug": "structurize" },
+      { "name": "Domum Ornamentum", "slug": "domum-ornamentum" },
+      { "name": "Framed Blocks", "slug": "framedblocks" },
+      { "name": "Macaw's Bridges", "slug": "macaws-bridges" },
+      { "name": "Macaw's Doors", "slug": "macaws-doors" },
+      { "name": "Macaw's Fences and Walls", "slug": "macaws-fences-and-walls" },
+      { "name": "Effortless Building", "slug": "effortless-building" },
+      { "name": "Chipped", "slug": "chipped" }
+    ],
+    "npc_world_travel": [
+      { "name": "Guard Villagers", "slug": "guard-villagers" },
+      { "name": "Waystones", "slug": "waystones" },
+      { "name": "Small Ships", "slug": "small-ships" },
+      { "name": "Xaero's Minimap", "slug": "xaeros-minimap" },
+      { "name": "Xaero's World Map", "slug": "xaeros-world-map" }
+    ],
+    "rpg_progression": [
+      { "name": "Puffish Skills", "slug": "puffish-skills" },
+      { "name": "Apotheosis", "slug": "apotheosis" },
+      { "name": "Gateways to Eternity", "slug": "gateways-to-eternity" },
+      { "name": "Better Combat", "slug": "better-combat" },
+      { "name": "Craft to Exile: Mine and Slash", "slug": "mine-and-slash", "note": "install last among RPG mods; loot scaling conflicts with Apotheosis, configure one down" }
+    ],
+    "fantasy_magic": [
+      { "name": "Ars Nouveau", "slug": "ars-nouveau" },
+      { "name": "Iron's Spells 'n Spellbooks", "slug": "irons-spells-n-spellbooks" },
+      { "name": "Origins (Forge port)", "slug": "origins-forge", "note": "verify a 1.20.1 Forge build exists on CurseForge before installing" },
+      { "name": "MC Dungeons Weapons", "slug": "mc-dungeons-weapons" },
+      { "name": "MC Dungeons Armors", "slug": "mc-dungeons-armors" },
+      { "name": "Simply Swords", "slug": "simply-swords" },
+      { "name": "Cataclysm", "slug": "cataclysm" },
+      { "name": "Mowzie's Mobs", "slug": "mowzies-mobs" }
+    ],
+    "worldgen": [
+      { "name": "Tectonic", "slug": "tectonic" },
+      { "name": "Terralith", "slug": "terralith" },
+      { "name": "Biomes O' Plenty", "slug": "biomes-o-plenty" },
+      { "name": "TerraBlender", "slug": "terrablender" },
+      { "name": "When Dungeons Arise", "slug": "when-dungeons-arise" },
+      { "name": "Structory", "slug": "structory" }
+    ],
+    "visuals": [
+      { "name": "Distant Horizons", "slug": "distant-horizons" },
+      { "name": "Oculus (shaders for Forge)", "slug": "oculus" },
+      { "name": "Embeddium (renderer)", "slug": "embeddium" },
+      { "name": "FerriteCore", "slug": "ferritecore" },
+      { "name": "ModernFix", "slug": "modernfix" },
+      { "name": "Canary", "slug": "canary" }
+    ],
+    "qol": [
+      { "name": "JEI", "slug": "jei" },
+      { "name": "Jade", "slug": "jade" },
+      { "name": "Mouse Tweaks", "slug": "mouse-tweaks" },
+      { "name": "AppleSkin", "slug": "appleskin" },
+      { "name": "FTB Library", "slug": "ftb-library" },
+      { "name": "FTB Chunks", "slug": "ftb-chunks" },
+      { "name": "FTB Teams", "slug": "ftb-teams" }
+    ]
+  },
+  "shaders": [
+    { "name": "Complementary Unbound", "note": "best Distant Horizons integration" },
+    { "name": "Complementary Reimagined", "note": "alternative, softer look" }
+  ],
+  "resource_packs": [
+    { "name": "Jicklus", "note": "subtle medieval-ish overhaul, vanilla-adjacent UI" },
+    { "name": "Stay True", "note": "gentle vanilla polish" },
+    { "name": "Better Leaves", "note": "fuller foliage" }
+  ],
+  "known_conflicts": [
+    "Epic Fight vs Better Combat: install only one",
+    "Mine and Slash vs Apotheosis: both scale loot; tune one down"
+  ]
+}
